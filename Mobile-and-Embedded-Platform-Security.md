@@ -1,4 +1,3 @@
-# Mobile and Embedded Platform Security
 PhD dissertation by Elena Reshetova. 
 
 The current draft of the dissertation can be found at [dissertation draft](https://github.com/ereshetova/dissertation/blob/master/dissertation.pdf)
