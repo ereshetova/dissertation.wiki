@@ -2,7 +2,7 @@ PhD dissertation by Elena Reshetova.
 
 This dissertation is composed from the following 6 publications:
 
-1. [Kostiainen, Kari and Reshetova, Elena and Ekberg, Jan-Erik and Asokan, N., _Old, new, borrowed, blue: a perspective on the evolution of mobile platform security architectures_](https://github.com/ereshetova/dissertation/blob/master/publications/P1.pdf)
+1. [Kostiainen, Kari and Reshetova, Elena and Ekberg, Jan-Erik and Asokan, N., _Old, new, borrowed, blue: a perspective on the evolution of mobile platform security architectures_, Proceedings of the First ACM Conference on Data and Application Security and Privacy, San Antonio, USA, pages 13--24, February 2011](https://github.com/ereshetova/dissertation/blob/master/publications/P1.pdf)
 2. [Reshetova, Elena and Bonazzi, Filippo and Nyman, Thomas and Borgaonkar, Ravishankar and Asokan, N, _Characterizing SEAndroid Policies in the Wild_](https://github.com/ereshetova/dissertation/blob/master/publications/P2.pdf)
 3. [Reshetova, Elena and Bonazzi, Filippo and and Asokan, N, _SELint: an SEAndroid policy analysis tool_](https://github.com/ereshetova/dissertation/blob/master/publications/P3.pdf)
 4. [Reshetova, Elena and Karhunen, Janne and Nyman, Thomas and Asokan, N, _Security of OS-Level Virtualization Technologies_](https://github.com/ereshetova/dissertation/blob/master/publications/P4.pdf)
