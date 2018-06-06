@@ -1,4 +1,6 @@
-PhD dissertation by Elena Reshetova. 
+PhD dissertation by Elena Reshetova.
+
+[Up-to-date PDF version](https://github.com/ereshetova/dissertation/blob/master/dissertation.pdf)
 
 This dissertation is composed from the following 6 publications:
 
